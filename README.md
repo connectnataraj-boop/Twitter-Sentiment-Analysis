@@ -348,6 +348,11 @@ print(predict_bert("The fabric quality is amazing", model, tokenizer, device))
 
 ## Author
 
+**S. Nataraj** — AI Engineer | Deep Learning & Gen AI
+Tirupur, Tamil Nadu, India
+📧 connectnataraj@outlook.com
+🔗 [GitHub](https://github.com/connectnataraj-boop) · [LinkedIn](https://www.linkedin.com/in/nataraj-sb-b5a84a3b7/)
+
 Built as part of a self-directed ML learning journey — career transition from 10 years in the garment industry to ML engineering.
 
 Every problem encountered in this project (model collapse, overfitting, GPU setup, stale kernels, BERT training instability) was diagnosed and fixed through systematic testing — not copied from tutorials.
